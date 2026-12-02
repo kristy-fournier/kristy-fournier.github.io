@@ -1,0 +1,45 @@
+body {
+    font-family: "Work Sans", sans-serif;
+    background: #eeeeee;
+
+}
+
+.txt-500 {
+font-optical-sizing: auto;
+font-weight: 500;
+}
+
+.txt-400 {
+
+font-weight: 400;
+}
+
+.center-block > * {
+    text-align: center;
+    
+}
+
+.center {
+    text-align: center;
+}
+
+.top-header {
+    margin-top: 2em;
+}
+
+button {
+    font-family: inherit;
+}
+
+.contact-card {
+    max-width: 480px;
+    background-color: #d7d7d7;
+    margin: 4rem auto;
+    padding: 10px 5px;
+}
+
+.contact-card > hr {
+    max-width: 95%;
+}
+
+a, a:visited { color: #0000ee; }

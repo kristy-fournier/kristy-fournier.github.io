@@ -1,0 +1,23 @@
+.navbar {
+    background: #dddddd;
+    width: 100%;
+    list-style-type: none;
+    display: flex;
+    padding:0;
+    margin: 0;
+}
+
+.navbar li a {
+  display: block;
+  color: #000000;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.navbar li a:hover {
+    background: #d0d0d0;
+}
+
+.navbar li.navbar-active {
+    background: #d0d0d0;
+}
